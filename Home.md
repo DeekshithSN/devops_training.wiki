@@ -33,3 +33,5 @@ Command-Line Arguments | $0, $1, $2, $@, $#, parsing flags with getopts
 Error Handling | Exit codes, set -x
 Modularization & Reusability | Sourcing scripts (source, .), using config files, reusable functions
 DevOps Use Cases | Health checks, CI/CD helper scripts, log monitoring, backups, git deployment, service restarts
+
+
