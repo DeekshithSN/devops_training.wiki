@@ -2,6 +2,7 @@
 
 **1. Linux Essentials for DevOps 🐧** 
 ------
+✅ Number Hours to complete - **5 to 7 hrs**
 
 Topic | Description
 -- | --
@@ -21,6 +22,9 @@ Editors | vi and its short cuts
 
 **2.🧾 Shell Scripting Concepts for DevOps** 
 ---------
+
+✅ Number Hours to complete - **5 to 7 hrs**
+
 Concept | Topics Included
 -- | --
 Shell Basics | Shebang (#!/bin/bash), script execution, file permissions, script structure
